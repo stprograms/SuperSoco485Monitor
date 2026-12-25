@@ -1,5 +1,6 @@
 [![.NET Unit Test](https://github.com/stprograms/SuperSoco485Monitor/actions/workflows/dotnet.yml/badge.svg)](https://github.com/stprograms/SuperSoco485Monitor/actions/workflows/dotnet.yml)
 
+> ⚠️ **Disclaimer** — All information is provided as is, without warranty. Use at your own risk. See [DISCLAIMER.md](./DISCLAIMER.md). 
 # SuperSoco485Monitor
 C# Application to monitor the communication on the internal RS485 Bus on SuperSoco Motorcycles
 
